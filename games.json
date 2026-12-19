@@ -1,5 +1,11 @@
 [
   {
+    "name": "Boxity.io",
+    "image": "https://imgs.crazygames.com/bloxity-io_1x1/20261019060604/bloxity-io_1x1-cover.png?format=auto&quality=100&metadata=none&width=1200",
+    "link": "https://bloxity.io/",
+    "category": ".io"
+  },
+  {
     "name": "Bloxd.io",
     "image": "https://imgs.crazygames.com/bloxdhop-io_1x1/20261027023447/bloxdhop-io_1x1-cover.png",
     "link": "https://bloxd.io/",
