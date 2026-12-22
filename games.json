@@ -1,5 +1,11 @@
 [
   {
+    "name": "Bloob.io",
+    "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/clgaw.jpg",
+    "link": "https://bloob.io/",
+    "category": ".io"
+  },
+  {
     "name": "Mechacraft.io",
     "image": "https://img.rocketgames.io/card/games/m/mechacraft-io/mechacraft-io.29043b.jpg",
     "link": "https://mechacraft.io/",
