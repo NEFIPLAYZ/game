@@ -1,5 +1,11 @@
 [
   {
+    "name": "Chess",
+    "image": "https://www.chess.com/bundles/web/images/offline-play/standardboard.png",
+    "link": "https://www.chess.com/",
+    "category": ".io"
+  },
+  {
     "name": "Bloob.io",
     "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/clgaw.jpg",
     "link": "https://bloob.io/",
