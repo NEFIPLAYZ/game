@@ -1,5 +1,11 @@
 [
   {
+    "name": "Delivery Kalesh",
+    "image": "https://www.chess.com/bundles/web/images/offline-play/standardboard.png",
+    "link": "https://www.chess.com/",
+    "category": "Simulation"
+  },
+  {
     "name": "Chess",
     "image": "https://www.chess.com/bundles/web/images/offline-play/standardboard.png",
     "link": "https://www.chess.com/",
